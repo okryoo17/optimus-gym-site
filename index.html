@@ -228,6 +228,15 @@ td.x small{display:block;color:var(--y);font-size:11px}
 .step p{font-size:14.5px;color:#4a443c;margin-top:4px}
 .trial-cta{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:44px}
 .trial-cta .btn{font-size:17px;padding:20px 28px}
+.dec{margin:22px 0 4px;border:1px solid var(--y)}
+.dec .dh{background:var(--y);color:var(--ink);font-family:Anton,sans-serif;letter-spacing:.22em;font-size:14px;padding:7px 16px}
+.dec .db{padding:16px 16px 14px;color:var(--tx)}
+.dec .d1,.dec .d2,.dec .d3,.dec .d4{display:block}
+.dec .d1{font-size:14px;font-weight:700;padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid rgba(255,255,255,.16)}
+.dec .d2{font-size:13px;font-weight:700}
+.dec .d3{font-size:clamp(28px,8vw,34px);font-weight:900;line-height:1.35;color:var(--y);letter-spacing:.04em}
+.dec .d4{font-size:12px;color:#cfc8bd;margin-top:4px}
+html[lang=en] .dec .d3{font-size:24px;letter-spacing:0}
 .sp{padding:90px 0;border-top:1px solid var(--rule)}
 .spw{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:end}
 .sp p{color:#d9d3c9}
@@ -400,8 +409,8 @@ document.addEventListener('DOMContentLoaded',function(){try{
 <div class="stats">
 <div class="stat" data-reveal data-reveal-delay="300"><b><i>¥</i><span class="cnt" data-to="0">0</span></b><span class="ja">体験・​見学1回</span><span class="en">First trial class</span></div>
 <div class="stat" data-reveal data-reveal-delay="380"><b><i>PRO</i></b><span class="ja">王者・プロの​コーチ陣</span><span class="en">Champion &amp; pro coaches</span></div>
-<div class="stat" data-reveal data-reveal-delay="540"><b><i>KIDS</i></b><span class="ja">小3から。​月・水・木・土 <span style="white-space:nowrap">18:30〜</span></span><span class="en">Age 8+. Mon/Wed/Thu/Sat 18:30–</span></div>
-<div class="stat" data-reveal data-reveal-delay="620"><b><span class="cnt" data-to="6">0</span><i> DAYS</i></b><span class="ja">月〜土 朝10:00〜／夜20:10〜</span><span class="en">Mon–Sat, mornings 10:00 &amp; nights 20:10</span></div>
+<div class="stat" data-reveal data-reveal-delay="540"><b><i>KIDS</i></b><span class="ja"><span class="nw">キッズ体験は5歳から。</span><br>月・水・木・土 <span style="white-space:nowrap">18:30〜</span></span><span class="en">Kids trial from age 5. Mon/Wed/Thu/Sat 18:30–</span></div>
+<div class="stat" data-reveal data-reveal-delay="620"><b><span class="cnt" data-to="6">0</span><i> DAYS</i></b><span class="ja">月〜土 <span class="nw">朝10:00〜／</span><wbr><span class="nw">夜20:10〜</span></span><span class="en">Mon–Sat, mornings 10:00 &amp; nights 20:10</span></div>
 </div>
 </div>
 </div>
@@ -439,7 +448,7 @@ document.addEventListener('DOMContentLoaded',function(){try{
 <h3><small><span class="ja">OOTA DOJO 総代表</span><span class="en">Head of OOTA DOJO</span></small><span class="ja">太田 純一</span><span class="en">Junichi Ota</span></h3>
 <ul class="facts">
 <li><i>01</i><span><span class="ja">MMA戦績 16勝9敗。​パンクラスを​主戦場に​戦う</span><span class="en">MMA record 16-9, mainly in PANCRASE</span></span></li>
-<li><i>02</i><span><span class="ja">パンクラス公認審判員・K-1公式審判員</span><span class="en">Official PANCRASE and K-1 referee</span></span></li>
+<li><i>02</i><span><span class="ja"><span class="nw">パンクラス</span><wbr><span class="nw">公認審判員・</span><wbr><span class="nw">K-1公式審判員</span></span><span class="en">Official PANCRASE and K-1 referee</span></span></li>
 <li><i>03</i><span><span class="ja">ブラジリアン柔術 黒帯</span><span class="en">Brazilian jiu-jitsu black belt</span></span></li>
 </ul></div></div>
 </div>
@@ -453,13 +462,13 @@ document.addEventListener('DOMContentLoaded',function(){try{
 </div></section>
 
 <section id="class" class="paper cut"><div class="wrap">
-<div class="head"><div class="eyebrow" data-reveal>CLASSES</div><h2 class="h2" data-reveal data-reveal-delay="80"><span class="ja">自分に​合う​入口から。</span><span class="en">Start where you fit.</span></h2><p class="sub" data-reveal data-reveal-delay="160"><span class="ja">小学3年生から​シニアまで。​フィットネスから​選手育成まで。​スパーリング​（対人）は​希望者のみです。</span><span class="en">From 3rd graders to seniors, fitness to fighters. Sparring is optional.</span></p></div>
+<div class="head"><div class="eyebrow" data-reveal>CLASSES</div><h2 class="h2" data-reveal data-reveal-delay="80"><span class="ja">自分に​合う​入口から。</span><span class="en">Start where you fit.</span></h2><p class="sub" data-reveal data-reveal-delay="160"><span class="ja">キッズから​シニアまで​<br><span class="nw">キッズ体験は5歳から</span>。​フィットネスから​選手育成まで。​スパーリング​（対人）は​希望者のみです。</span><span class="en">From kids (trial from age 5) to seniors, fitness to fighters. Sparring is optional.</span></p></div>
 <div class="cls-g">
 
 <div>
-<div class="cl-row has-ph" data-reveal><div class="n">01</div><div class="rph"><img src="img/cls_kick.jpg" alt="深谷のMMA・キックボクシング・グラップリングクラス" loading="lazy"></div><h3><span class="ja">MMA・キックボクシング・​グラップリング</span><span class="en">MMA, Kickboxing, Grappling</span><small>GENERAL / FIGHTERS</small></h3><p><span class="ja"><span class="nw">総合格闘技・</span><wbr><span class="nw">キックボクシング・</span><wbr><span class="nw">グラップリング。</span><wbr><span class="nw"><b>通い​放題</b>。</span><wbr><span class="nw">深谷で</span><wbr><span class="nw">キックボクシングを</span><wbr><span class="nw">始めたい初心者から、</span><wbr><span class="nw">試合を目指す人まで。</span></span><span class="en">MMA, kickboxing and grappling. <b>Unlimited classes.</b></span></p></div>
+<div class="cl-row has-ph" data-reveal><div class="n">01</div><div class="rph"><img src="img/cls_kick.jpg" alt="深谷のMMA・キックボクシング・グラップリングクラス" loading="lazy"></div><h3><span class="ja"><span class="nw">MMA・</span><wbr><span class="nw">キックボクシング・</span><wbr><span class="nw">グラップリング</span></span><span class="en">MMA, Kickboxing, Grappling</span><small>GENERAL / FIGHTERS</small></h3><p><span class="ja"><span class="nw">総合格闘技・</span><wbr><span class="nw">キックボクシング・</span><wbr><span class="nw">グラップリング。</span><wbr><span class="nw"><b>通い​放題</b>。</span><wbr><span class="nw">深谷で</span><wbr><span class="nw">キックボクシングを</span><wbr><span class="nw">始めたい初心者から、</span><wbr><span class="nw">試合を目指す人まで。</span></span><span class="en">MMA, kickboxing and grappling. <b>Unlimited classes.</b></span></p></div>
 <div class="cl-row has-ph" data-reveal data-reveal-delay="70"><div class="n">02</div><div class="rph"><img src="img/cls_fitkick.jpg" alt="深谷のフィットネスキックボクシングクラス" loading="lazy"></div><h3><span class="ja">フィットネスキック</span><span class="en">Fitness Kickboxing</span><small>FITNESS</small></h3><p><span class="ja"><span class="nw">対人戦なし。</span><wbr><span class="nw">基礎・ミット打ち・インターバルで、</span><wbr><span class="nw">ダイエットと​ストレス発散に。</span><br><span class="nw">開催日時は​LINEで</span><wbr><span class="nw">お問い合わせ​ください。</span></span><span class="en">No sparring. Pads and intervals for weight loss and stress relief. Ask us on LINE for class times.</span></p></div>
-<div class="cl-row has-ph" data-reveal data-reveal-delay="140"><div class="n">03</div><div class="rph"><img src="img/kids.jpg" alt="深谷のキッズ格闘技クラス" loading="lazy"></div><h3><span class="ja">キッズクラス</span><span class="en">Kids Class</span><small>AGE 8+</small></h3><p><span class="ja"><b>小3から。​月・水・木・土 18:30〜19:45</b>。​週1回 月6,000円から、​週4回まで​選べます。​水曜は​田嶋コーチ、​木曜は​右京コーチ。</span><span class="en"><b>From 3rd grade. Mon/Wed/Thu/Sat 18:30–19:45.</b> From ¥6,000/month (once a week), up to 4x a week. Coach Tajima on Wednesdays, Coach Ukyo on Thursdays.</span></p></div>
+<div class="cl-row has-ph" data-reveal data-reveal-delay="140"><div class="n">03</div><div class="rph"><img src="img/kids.jpg" alt="深谷のキッズ格闘技クラス" loading="lazy"></div><h3><span class="ja">キッズクラス</span><span class="en">Kids Class</span><small>TRIAL 5+</small></h3><p><span class="ja"><b><span class="nw">キッズ体験は5歳から。</span></b><br><b>月・水・木・土 18:30〜19:45</b>。​週1回 月6,000円から、​週4回まで​選べます。​水曜は​田嶋コーチ、​木曜は​右京コーチ。</span><span class="en"><b>Kids trial from age 5. Mon/Wed/Thu/Sat 18:30–19:45.</b> From ¥6,000/month (once a week), up to 4x a week. Coach Tajima on Wednesdays, Coach Ukyo on Thursdays.</span></p></div>
 <div class="cl-row has-ph" data-reveal data-reveal-delay="210"><div class="n">04</div><div class="rph"><img src="img/cls_women.jpg" alt="深谷の女性限定フィットネスクラス" loading="lazy"></div><h3><span class="ja">女性フィットネス</span><span class="en">Women's Fitness</span><small>WOMEN ONLY</small></h3><p><span class="ja"><b>女性限定。​月・水・​金 9:00〜10:00</b>。​週1回 月10,000円から。</span><span class="en"><b>Women only. Mon/Wed/Fri 9:00–10:00.</b> From ¥10,000/month.</span></p></div>
 <div class="cl-row" data-reveal data-reveal-delay="350"><div class="n">05</div><h3><span class="ja">ビジター・​出稽古</span><span class="en">Visitors &amp; Drop-ins</span><small>PAY PER VISIT</small></h3><p><span class="ja">ビジターは​1回1時間 3,500円。​出稽古は​1回3,000円。​OOTA DOJO各支部の​方は​出稽古無料。</span><span class="en">Visitors (non-members) ¥3,500 per hour. Cross-training from another gym ¥3,000. Free for OOTA DOJO members.</span></p></div>
 </div>
@@ -503,7 +512,7 @@ document.addEventListener('DOMContentLoaded',function(){try{
 <div style="margin-top:8px;font-weight:700"><span class="ja">一般の​大人の​方が​入会する​場合</span><span class="en">Adult general membership, first payment</span></div>
 <div class="sum">¥34,000</div>
 <div style="font-size:13px;color:#cfc8bd"><span class="ja">月会費2か​月分 24,000円 ＋ <span class="nw">入会金 10,000円</span></span><span class="en">2 months' fees ¥24,000 + enrollment ¥10,000</span></div>
-<ul><li><span class="ja">体験・​見学は​1回無料</span><span class="en">First trial is free</span></li><li><span class="ja">お支払いは​現金​（手渡し）か​PayPayマネー</span><span class="en">Pay in cash (in person) or with PayPay Money</span></li><li><span class="ja">シャワーは​月＋500円</span><span class="en">Shower +¥500/month</span></li><li><span class="ja">OOTA DOJOの​会員は、​熊谷・​大宮・​秩父の​各道場にも​通えます</span><span class="en">Members can also train at OOTA DOJO Kumagaya, Omiya and Chichibu</span></li></ul>
+<div class="dec"><div class="dh">DECEMBER ONLY</div><div class="db"><span class="ja"><span class="d1"><span class="nw">12月は通常クラスの</span><wbr><span class="nw">体験無料。</span></span><span class="d2">体験当日にご入会で</span><span class="d3">入会金無料</span><span class="d4">（12月31日まで）</span></span><span class="en"><span class="d1">Free trial for regular classes in December.</span><span class="d2">Join on the day of your trial:</span><span class="d3">No enrollment fee</span><span class="d4">(until December 31)</span></span></div></div><ul><li><span class="ja">体験・​見学は​1回無料</span><span class="en">First trial is free</span></li><li><span class="ja">お支払いは​現金​（手渡し）か​PayPayマネー</span><span class="en">Pay in cash (in person) or with PayPay Money</span></li><li><span class="ja">シャワーは​月＋500円</span><span class="en">Shower +¥500/month</span></li><li><span class="ja">OOTA DOJOの​会員は、​熊谷・​大宮・​秩父の​各道場にも​通えます</span><span class="en">Members can also train at OOTA DOJO Kumagaya, Omiya and Chichibu</span></li></ul>
 </div>
 </div>
 </div></section>
@@ -515,7 +524,8 @@ document.addEventListener('DOMContentLoaded',function(){try{
 <div class="step" data-reveal data-reveal-delay="90"><div class="n">02</div><h3><span class="ja">日時を​決める</span><span class="en">Pick a date</span></h3><p><span class="ja">クラスと​日時を​相談して​決めます。</span><span class="en">We'll match you with the right class and time.</span></p></div>
 <div class="step" data-reveal data-reveal-delay="180"><div class="n">03</div><h3><span class="ja">手ぶらで​OK</span><span class="en">Nothing to bring</span></h3><p><span class="ja">動きやすい​服装だけで。​道具は​不要、​体験は​1回無料。​無料駐車場完備なので​車で​どうぞ。</span><span class="en">Just wear comfortable clothes. No gear needed, first class is free, and parking is free.</span></p></div>
 </div>
-<div class="trial-cta" data-reveal><a class="btn line js-line" href="#trial"><svg><use href="#lineic"/></svg><span class="ja">無料体験申し込みは​コチラ</span><span class="en">Book a free trial on LINE</span><span class="arw">→</span></a><div><div class="mut" style="font-size:12px"><span class="ja">お電話でも​受付中</span><span class="en">Or call us</span></div><a class="tel" href="tel:08088345704">📞 080-8834-5704</a><div class="mut" style="font-size:12px;margin-top:10px"><span class="ja">メールでの​お問い合わせ</span><span class="en">Email us</span></div><a class="mail" href="mailto:optimus.mma.fukaya@gmail.com?subject=OPTIMUS%20GYM%20%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">optimus.mma.fukaya@gmail.com</a></div></div>
+<div class="trial-cta" data-reveal><a class="btn line js-line" href="#trial"><svg><use href="#lineic"/></svg><span class="ja">無料体験申し込みは​コチラ</span><span class="en">Book a free trial on LINE</span><span class="arw">→</span></a><div><div class="mut" style="font-size:12px"><span class="ja">お電話でも​受付中</span><span class="en">Or call us</span></div><a class="tel" href="tel:08088345704">📞 080-8834-5704</a>
+<div class="mut" style="font-size:12px;margin-top:10px"><span class="ja">メールでの​お問い合わせ</span><span class="en">Email us</span></div><a class="mail" href="mailto:optimus.mma.fukaya@gmail.com?subject=OPTIMUS%20GYM%20%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">optimus.mma.fukaya@gmail.com</a></div></div>
 </div></section>
 
 <section id="about"><div class="wrap ab">
@@ -549,11 +559,11 @@ document.addEventListener('DOMContentLoaded',function(){try{
 
 <section class="final"><div class="bg"><img src="img/train.jpg" alt="OPTIMUS GYM 深谷 全員でのトレーニング風景" loading="lazy" data-parallax="0.15"></div><div class="wrap">
 <div class="eyebrow" data-reveal>JOIN OPTIMUS</div>
-<h2 data-reveal data-reveal-delay="80"><span class="ja">まずは​1回、<br>マットに<span class="y">上がろう。</span></span><span class="en">Step on the mat.<br><span class="y">First class is on us.</span></span></h2>
+<h2 data-reveal data-reveal-delay="80"><span class="ja">まずは​1回、<br>マットに<span class="y nw">上がろう。</span></span><span class="en">Step on the mat.<br><span class="y">First class is on us.</span></span></h2>
 <div class="cta" data-reveal data-reveal-delay="160"><a class="btn line js-line" href="#trial"><svg><use href="#lineic"/></svg><span class="ja">無料体験申し込みは​コチラ​（LINE）</span><span class="en">Book a free trial on LINE</span><span class="arw">→</span></a><a class="tl" href="https://www.instagram.com/optimusgym.mma/" target="_blank" rel="noopener">Instagram<span class="arw">→</span></a></div>
 </div></section>
 
-<div class="cw" data-sec="concierge_banner"><div class="wrap"><a class="js-cw" href="https://web.circularhouseinc.com/ja?utm_source=optimus-mma&amp;utm_medium=banner&amp;utm_campaign=hp_footer" target="_blank" rel="noopener"><b>こんなHPを、月9,800円〜で。</b>作りたい方は、コンシェルジュWebへ今すぐお問い合わせ！<span class="arw"> →</span></a></div></div>
+<div class="cw" data-sec="concierge_banner"><div class="wrap"><a class="js-cw" href="https://web.circularhouseinc.com/ja?utm_source=optimus-mma&amp;utm_medium=banner&amp;utm_campaign=hp_footer" target="_blank" rel="noopener"><b>こんなHPを、月9,800円〜で。</b><span class="nw">作りたい方は、</span><wbr><span class="nw">コンシェルジュWebへ</span><wbr><span class="nw">今すぐ</span><wbr><span class="nw">お問い合わせ！</span><span class="arw"> →</span></a></div></div>
 
 <footer><div class="wrap"><span>© 2026 OPTIMUS GYM ／ OOTA DOJO GROUP</span></div></footer>
 
@@ -615,7 +625,7 @@ const FAQ=[
 {k:["料金","月謝","会費","値段","いくら","price","cost","fee","much"],q:{ja:"料金はいくらですか？",en:"How much does it cost?"},a:{ja:"月会費（税込）\n・選手育成 15,000円（通い放題）\n・一般 12,000円（通い放題）\n・フィットネス 10,000円〜\n・キッズ 6,000円〜\n入会金 10,000円、ビジター1回1時間 3,500円です。",en:"Monthly (tax incl.)\n・Fighter program ¥15,000 (unlimited)\n・General ¥12,000 (unlimited)\n・Fitness from ¥10,000\n・Kids from ¥6,000\nEnrollment fee ¥10,000. Visitor ¥3,500 per hour."}},
 {k:["入会","初期","最初","必要","join","enroll","sign"],q:{ja:"入会のときにいくら必要？",en:"What do I pay to join?"},a:{ja:"入会月と翌月の月会費2か月分＋入会金10,000円です。一般の大人なら34,000円です。お支払いは現金（手渡し）かPayPayマネーです。",en:"Two months' fees plus the ¥10,000 enrollment fee. A general adult pays ¥34,000. Pay in cash (in person) or with PayPay Money."}},
 {k:["初心者","初めて","未経験","怖","スパー","beginner","never","sparring","scared"],q:{ja:"格闘技が初めてでも大丈夫？",en:"I've never trained. Is that OK?"},a:{ja:"大丈夫です。どのクラス・どの時間から始めるかは、LINEで相談して決められます。スパーリング（対人）は希望者のみなので、無理にやることはありません。",en:"Absolutely. We'll help you choose a class and time on LINE, and sparring is optional — no one will force you."}},
-{k:["キッズ","子ども","子供","小学","kid","kids","child","children","son","daughter"],q:{ja:"子どもは何歳から？",en:"What age can kids start?"},a:{ja:"小学3年生から参加できます。月・水・木・土の18:30〜19:45。週1回 月6,000円から、週4回まで選べます。",en:"From 3rd grade (around age 8). Mon/Wed/Thu/Sat 18:30–19:45. From ¥6,000/month for once a week, up to 4 times a week."}},
+{k:["キッズ","子ども","子供","小学","kid","kids","child","children","son","daughter"],q:{ja:"子どもは何歳から？",en:"What age can kids start?"},a:{ja:"キッズ体験は5歳からです。月・水・木・土の18:30〜19:45。週1回 月6,000円から、週4回まで選べます。",en:"Kids trial classes are from age 5. Mon/Wed/Thu/Sat 18:30–19:45. From ¥6,000/month for once a week, up to 4 times a week."}},
 {k:["女性","レディース","women","woman","female","ladies"],q:{ja:"女性だけのクラスは？",en:"Any women-only classes?"},a:{ja:"女性限定フィットネスがあります。時間割では月・水・金の9:00〜10:00。週1回 月10,000円からです。",en:"Yes — women-only fitness, Mon/Wed/Fri 9:00–10:00 on the schedule. From ¥10,000/month for once a week."}},
 {k:["試合","プロ","大会","rizin","ufc","deep","pancrase","パンクラス","fight","compete"],q:{ja:"試合に出られますか？",en:"Can I compete?"},a:{ja:"はい。阿部右京コーチがマッチメイクを担当していて、アマチュア大会にすぐ出られる手はずがあります。",en:"Yes. Coach Ukyo Abe handles matchmaking, and members can enter amateur events amateur events."}},
 {k:["コーチ","先生","田嶋","右京","ダニエル","coach","tajima","ukyo","daniel","instructor"],q:{ja:"どんなコーチがいますか？",en:"Who are the coaches?"},a:{ja:"代表の小池ダニエル、水曜は現パンクラス バンタム級王者の田嶋椋コーチ、木曜はプロMMA 9勝（KO・一本で6勝）の阿部右京コーチ。OOTA DOJO総代表の太田純一も在籍しています。",en:"Head of the gym Daniel; Ryo Tajima, the reigning PANCRASE Bantamweight Champion (Wednesdays); Ukyo Abe, a pro MMA fighter with 9 wins, 6 by KO or submission (Thursdays); and OOTA DOJO head Junichi Ota."}},
